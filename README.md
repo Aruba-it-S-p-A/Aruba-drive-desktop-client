@@ -1,17 +1,35 @@
-<p align="center"><img src="assets/aruba-logo.svg" width="130" alt="Aruba"></p>
-<p align="center"><img src="assets/aruba-drive-title.png" width="420" alt="Aruba Drive"></p>
-<h2 align="center">Desktop Client</h2>
+<p align="center"><img src="assets/aruba-logo.svg" width="120" alt="Aruba"></p>
+<p align="center"><img src="assets/aruba-drive-icon.svg" width="140" alt="Logo originale Aruba Drive"></p>
+<h1 align="center">Aruba Drive</h1>
+<h3 align="center">Desktop Client</h3>
 <p align="center">Accedi ai tuoi file e sincronizzali direttamente dal tuo computer.</p>
 
 ## Scarica Aruba Drive Desktop
 
-Scegli il pacchetto per il tuo sistema operativo.
+Seleziona il sistema operativo del tuo computer.
 
-| Windows | macOS | Linux |
-| :---: | :---: | :---: |
-| [![Download Windows](https://img.shields.io/badge/Download-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/download/windows-v4.0.11/Aruba%20Drive-Windows-4.0.11-build-41469-x64.msi) | [![Download macOS](https://img.shields.io/badge/Download-macOS-555555?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/download/macos-v4.0.11/Aruba%20Drive-macOS-4.0.11-build-23cd7b7b-bcea-49a4-b588-57784386a5b8.pkg) | [![Download Linux](https://img.shields.io/badge/Download-Linux-E95420?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/download/linux-v4.0.11/Aruba%20Drive-Linux64-4.0.11-build-41468.AppImage) |
-| **4.0.11** · MSI · x64 | **4.0.11** · PKG | **4.0.11** · AppImage · 64 bit |
-| [Release](https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/tag/windows-v4.0.11) | [Release](https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/tag/macos-v4.0.11) | [Release](https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/tag/linux-v4.0.11) |
+<table align="center">
+<tr>
+<td align="center" width="33%">
+<br><img src="assets/windows.svg" width="64" alt="Windows"><br><br><strong>Windows</strong><br><br>
+<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/download/windows-v4.0.11/Aruba%20Drive-Windows-4.0.11-build-41469-x64.msi"><img src="assets/download-windows.svg" width="180" alt="Download Windows"></a><br><br>
+<strong>4.0.11</strong> · MSI · x64<br>
+<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/tag/windows-v4.0.11">Release notes</a><br><br>
+</td>
+<td align="center" width="33%">
+<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apple-white.svg"><img src="assets/apple-black.svg" width="64" alt="macOS"></picture><br><br><strong>macOS</strong><br><br>
+<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/download/macos-v4.0.11/Aruba%20Drive-macOS-4.0.11-build-23cd7b7b-bcea-49a4-b588-57784386a5b8.pkg"><img src="assets/download-macos.svg" width="180" alt="Download macOS"></a><br><br>
+<strong>4.0.11</strong> · PKG<br>
+<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/tag/macos-v4.0.11">Release notes</a><br><br>
+</td>
+<td align="center" width="33%">
+<br><img src="assets/linux.svg" width="64" alt="Linux"><br><br><strong>Linux</strong><br><br>
+<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/download/linux-v4.0.11/Aruba%20Drive-Linux64-4.0.11-build-41468.AppImage"><img src="assets/download-linux.svg" width="180" alt="Download Linux"></a><br><br>
+<strong>4.0.11</strong> · AppImage · 64 bit<br>
+<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/tag/linux-v4.0.11">Release notes</a><br><br>
+</td>
+</tr>
+</table>
 
 ## Installazione
 
@@ -41,5 +59,5 @@ chmod +x "Aruba Drive-Linux64-4.0.11-build-41468.AppImage"
 - [Assistenza Aruba](https://assistenza.aruba.it/)
 - [Tutte le release](https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases)
 
----
-<p align="center"><img src="assets/aruba-drive-icon.svg" width="40" alt="Aruba Drive"></p>
+
+> **Nota:** gli archivi “Source code” generati da GitHub contengono i file del repository di distribuzione, non il codice sorgente del client.
