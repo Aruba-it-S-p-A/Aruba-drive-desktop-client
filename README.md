@@ -12,21 +12,21 @@ Seleziona il sistema operativo del tuo computer.
 <tr>
 <td align="center" width="33%">
 <br><img src="assets/windows.svg" width="64" alt="Windows"><br><br><strong>Windows</strong><br><br>
-<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/download/windows-v4.0.11/Aruba.Drive-Windows-4.0.11-build-41469-x64.msi"><img src="assets/download-windows.svg" width="180" alt="Download Windows"></a><br><br>
-<strong>4.0.11</strong> · MSI · x64<br>
-<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/tag/windows-v4.0.11">Release notes</a><br><br>
+<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/download/windows-v34.0.5/Aruba.Drive-Windows-34.0.5-build-42395-x64.msi"><img src="assets/download-windows.svg" width="180" alt="Download Windows"></a><br><br>
+<strong>34.0.5</strong> · MSI · x64<br>
+<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/tag/windows-v34.0.5">Release notes</a><br><br>
 </td>
 <td align="center" width="33%">
 <br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apple-white.svg"><img src="assets/apple-black.svg" width="64" alt="macOS"></picture><br><br><strong>macOS</strong><br><br>
-<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/download/macos-v4.0.11/Aruba.Drive-macOS-4.0.11-build-23cd7b7b-bcea-49a4-b588-57784386a5b8.pkg"><img src="assets/download-macos.svg" width="180" alt="Download macOS"></a><br><br>
-<strong>4.0.11</strong> · PKG<br>
-<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/tag/macos-v4.0.11">Release notes</a><br><br>
+<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/download/macos-v34.0.5/Aruba.Drive-macOS-34.0.5-build-063caf95-340e-4fb4-8950-2c1ef1b70099.pkg"><img src="assets/download-macos.svg" width="180" alt="Download macOS"></a><br><br>
+<strong>34.0.5</strong> · PKG<br>
+<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/tag/macos-v34.0.5">Release notes</a><br><br>
 </td>
 <td align="center" width="33%">
 <br><img src="assets/linux.svg" width="64" alt="Linux"><br><br><strong>Linux</strong><br><br>
-<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/download/linux-v4.0.11/Aruba.Drive-Linux64-4.0.11-build-41468.AppImage"><img src="assets/download-linux.svg" width="180" alt="Download Linux"></a><br><br>
-<strong>4.0.11</strong> · AppImage · 64 bit<br>
-<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/tag/linux-v4.0.11">Release notes</a><br><br>
+<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/download/linux-v34.0.5/Aruba.Drive-Linux64-34.0.5-build-42442.AppImage"><img src="assets/download-linux.svg" width="180" alt="Download Linux"></a><br><br>
+<strong>34.0.5</strong> · AppImage · 64 bit<br>
+<a href="https://github.com/Aruba-it-S-p-A/Aruba-drive-desktop-client/releases/tag/linux-v34.0.5">Release notes</a><br><br>
 </td>
 </tr>
 </table>
@@ -43,8 +43,8 @@ Scarica il pacchetto `.pkg`, aprilo e segui le istruzioni di installazione.
 Scarica il file `.AppImage`, rendilo eseguibile e avvialo:
 
 ```bash
-chmod +x "Aruba Drive-Linux64-4.0.11-build-41468.AppImage"
-./"Aruba Drive-Linux64-4.0.11-build-41468.AppImage"
+chmod +x "Aruba Drive-Linux64-34.0.5-build-41468.AppImage"
+./"Aruba Drive-Linux64-34.0.5-build-41468.AppImage"
 ```
 
 ## Configurazione e sincronizzazione
